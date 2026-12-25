@@ -262,30 +262,30 @@ const $=id=>document.getElementById(id);
 
 /* ===== データ ===== */
 const ALLY={
-  mini:{name:'見習いメイド',sp:'maid',g:'all',cost:60,cd:4,hp:140,atk:10,range:28,rate:1.0,speed:55,kb:3,s:.9,col:'#ffffff'},
-  broom:{name:'ほうきメイド',sp:'broom',g:'all',cost:170,cd:8,hp:230,atk:22,range:62,rate:2.6,speed:46,kb:3,s:.9,col:'#b08a6a',plain:1,area:1},
+  mini:{name:'見習いメイド',sp:'maid',g:'all',cost:60,cd:4,hp:140,atk:10,range:50,rate:1.0,speed:55,kb:3,s:.9,col:'#ffffff'},
+  broom:{name:'ほうきメイド',sp:'broom',g:'all',cost:170,cd:8,hp:230,atk:22,range:78,rate:2.6,speed:46,kb:3,s:.9,col:'#b08a6a',plain:1,area:1},
   lid:{name:'鍋の蓋メイド',sp:'lid',g:'tank',cost:180,cd:9,hp:900,atk:8,range:22,rate:1.6,speed:32,kb:2,s:.9,col:'#3f8a5c',plain:1},
-  hataki:{name:'はたきメイド',sp:'hataki',g:'atk',cost:110,cd:5,hp:60,atk:18,range:32,rate:0.9,speed:82,kb:3,s:.9,col:'#c7a2e8',plain:1},
+  hataki:{name:'はたきメイド',sp:'hataki',g:'atk',cost:110,cd:5,hp:60,atk:18,range:50,rate:0.9,speed:82,kb:3,s:.9,col:'#c7a2e8',plain:1},
   seed:{name:'種まきメイド',sp:'seed',g:'atk',cost:200,cd:10,hp:130,atk:22,range:170,rate:3.4,speed:30,kb:3,s:.9,col:'#e8d26a',plain:1,shoot:'seed'},
-  awa:{name:'泡立器メイド',sp:'aw',g:'tank',flr:.5,cost:120,cd:7,hp:130,atk:22,range:30,rate:1.8,speed:62,kb:3,s:.9,col:'#9aa0b4',plain:1,fly:26},
-  futon:{name:'布団叩きメイド',sp:'fut',g:'all',cost:50,cd:2.5,hp:90,atk:7,range:38,rate:.85,speed:62,kb:3,s:.9,col:'#f4b98a',plain:1},
+  awa:{name:'泡立器メイド',sp:'aw',g:'tank',flr:.5,cost:120,cd:7,hp:130,atk:22,range:50,rate:1.8,speed:62,kb:3,s:.9,col:'#9aa0b4',plain:1,fly:26},
+  futon:{name:'布団叩きメイド',sp:'fut',g:'all',cost:50,cd:2.5,hp:90,atk:7,range:55,rate:.85,speed:62,kb:3,s:.9,col:'#f4b98a',plain:1},
   joro:{name:'じょうろメイド',sp:'jor',g:'all',cost:150,cd:10,hp:55,atk:4,range:110,rate:4.8,speed:30,kb:3,s:.9,col:'#5a3f78',plain:1,slow:1,fxk:'water'},
-  steam:{name:'スチームメイド',sp:'stm',g:'all',flr:.5,cost:150,cd:8,hp:100,atk:9,range:40,rate:1.2,speed:60,kb:3,s:.9,col:'#a9a4d8',plain:1,fly:26,area:1,fxk:'steam'},
+  steam:{name:'スチームメイド',sp:'stm',g:'all',flr:.5,cost:150,cd:8,hp:100,atk:9,range:58,rate:1.2,speed:60,kb:3,s:.9,col:'#a9a4d8',plain:1,fly:26,area:1,fxk:'steam'},
   bucket:{name:'バケツメイド',sp:'bkt',g:'atk',cost:190,cd:10,hp:100,atk:20,range:95,rate:3.0,speed:30,kb:3,s:.9,col:'#a8d06a',plain:1,area:1,fxk:'water'},
   blower:{name:'ブロワーメイド',sp:'blw',g:'all',flr:.5,push:8,cost:210,cd:10,hp:60,atk:2,range:150,rate:0.5,speed:30,kb:3,s:.9,col:'#b8946a',plain:1,fly:26,area:1,fxk:'wind'},
   tea:{name:'ティーメイド',sp:'tea',g:'all',cost:160,cd:12,hp:50,atk:40,range:120,rate:4.5,speed:36,kb:3,s:.9,col:'#e0828c',plain:1,heal:1},
   zun:{name:'寸胴鍋メイド',sp:'zun',g:'tank',cost:300,cd:16,hp:1650,atk:6,range:22,rate:2.2,speed:24,kb:2,s:.9,col:'#9a9aa6',plain:1},
   spray:{name:'霧吹きメイド',sp:'spray',g:'atk',cost:240,cd:11,hp:150,atk:10,range:210,rate:1.8,speed:42,kb:3,s:.9,col:'#7fb8f0',plain:1,shoot:'drop'},
   flora:{name:'フローラ',sp:'fl',cost:500,cd:30,hp:700,atk:2,range:230,frange:330,rate:0.08,speed:18,kb:2,s:.9,col:'#3d5a40',plain:1,sup:1,gat:1},
-  scy:{name:'アイシレート',sp:'scy',cost:470,cd:26,hp:450,atk:140,range:78,rate:4.2,speed:46,kb:3,s:.9,col:'#e07a9a',plain:1,sup:1,scy:1,area:1},
+  scy:{name:'アイシレート',sp:'scy',cost:470,cd:26,hp:450,atk:140,range:92,rate:4.2,speed:46,kb:3,s:.9,col:'#e07a9a',plain:1,sup:1,scy:1,area:1},
   tel:{name:'テレシナ',sp:'tel',cost:470,cd:28,hp:340,atk:100,range:185,rate:6.5,speed:26,kb:3,s:.9,col:'#ff8a3d',plain:1,sup:1,gren:1,area:1},
   karen:{name:'カレン',sp:'kar',cost:440,cd:26,hp:320,atk:22,range:300,rate:3.6,speed:36,kb:3,s:.9,col:'#4a62ad',plain:1,sup:1,burst:3},
   keni:{name:'ケーニ',sp:'ken',cost:440,cd:26,hp:300,atk:9,range:230,rate:6,speed:20,kb:3,s:.9,col:'#7b4a94',plain:1,sup:1,drone:8},
   stra:{name:'ストラ',sp:'str',cost:440,cd:26,hp:340,atk:5,range:240,rate:3.2,speed:40,kb:3,s:.9,col:'#4a4a5c',plain:1,sup:1,burst:12,gap:.08,muz:[24,50],se:'smg'},
   imel:{name:'イメルサ',sp:'ime',cost:450,cd:26,hp:520,atk:14,range:130,rate:3.8,speed:62,kb:3,s:.9,col:'#c79be0',plain:1,sup:1,burst:1,pellet:6,gap:.2,muz:[22,69]},
   zerom:{name:'ゼロム',sp:'zr',cost:470,cd:28,hp:330,atk:125,range:190,rate:5.2,speed:34,kb:3,s:.9,col:'#a57bff',plain:1,sup:1,shoot:'shard',fly:24,cast:1},
-  aina:{name:'アイナ',sp:'ai',cost:480,cd:26,hp:420,atk:160,range:48,rate:3.0,speed:60,kb:3,s:.9,col:'#f2c230',plain:1,sup:1,iai:1},
-  mishe:{name:'ミーシェ',sp:'mi',cost:400,cd:18,hp:420,atk:16,range:34,rate:0.45,speed:76,kb:3,s:.9,col:'#c2185b',plain:1,sup:1,combo:1},
+  aina:{name:'アイナ',sp:'ai',cost:480,cd:26,hp:420,atk:160,range:66,rate:3.0,speed:60,kb:3,s:.9,col:'#f2c230',plain:1,sup:1,iai:1},
+  mishe:{name:'ミーシェ',sp:'mi',cost:400,cd:18,hp:420,atk:16,range:54,rate:0.45,speed:76,kb:3,s:.9,col:'#c2185b',plain:1,sup:1,combo:1},
   rio:{name:'リオ',sp:'rio',cost:420,cd:22,hp:380,atk:24,range:215,rate:1.2,speed:40,kb:3,s:.9,col:'#ff5f7e',plain:1,shoot:'pistol',sup:1,mid:1},
   hell:{name:'ヘルソング',sp:'hell',cost:500,cd:30,hp:300,atk:190,range:360,rate:3.4,post:2.0,speed:30,kb:2,s:.9,col:'#ffd23f',plain:1,shoot:'bullet',pierce:3,sup:1},
 };
@@ -295,13 +295,13 @@ const growOf=d=>GROW[d.g]||(d.sup?GROW.sup:GROW.all),maxLv=k=>ALLY[k].sup?20:10 
 const PARTY_MAX=4;
 const FOE={
   /* 中ボス「デカ怪人」：工場の体力が半分になると登場。hw=当たり判定の幅の元（無いときは76） sz=玉の大きさ splash=玉の爆発範囲 */
-  dhito:{name:'デカ一つ目怪人',sp:'mon',s:1.85,hw:56,area:1,hp:900,atk:45,range:50,rate:1.9,speed:22,kb:3,gold:200,exp:40,boss:1},
-  dneko:{name:'デカネコ面怪人',sp:'neko',s:1.5,hw:68,flip:1,area:1,hp:800,atk:70,range:70,rate:1.7,speed:30,kb:3,gold:250,exp:60,boss:1},
-  dtama:{name:'デカタマ投げ怪人',sp:'tama',s:1.8,hw:56,flip:1,shoot:'ball',sz:2.1,splash:55,hp:1200,atk:45,range:230,rate:3.2,speed:16,kb:3,gold:300,exp:80,boss:1},
-  dwisp:{name:'デカ人だま怪人',sp:'wisp',s:1.75,hw:58,fly:34,noflip:1,area:1,hp:1100,atk:23,range:50,rate:1.0,speed:30,kb:4,gold:350,exp:100,boss:1},
+  dhito:{name:'デカ一つ目怪人',sp:'mon',s:1.85,hw:56,area:1,hp:900,atk:45,range:50,rate:2.7,speed:22,kb:3,gold:200,exp:40,boss:1},
+  dneko:{name:'デカネコ面怪人',sp:'neko',s:1.5,hw:68,flip:1,area:1,hp:800,atk:70,range:70,rate:2.4,speed:30,kb:3,gold:250,exp:60,boss:1},
+  dtama:{name:'デカタマ投げ怪人',sp:'tama',s:1.8,hw:56,flip:1,shoot:'ball',sz:2.1,splash:55,hp:1200,atk:45,range:230,rate:4.4,speed:16,kb:3,gold:300,exp:80,boss:1},
+  dwisp:{name:'デカ人だま怪人',sp:'wisp',s:1.75,hw:58,fly:34,noflip:1,area:1,hp:1100,atk:23,range:50,rate:1.5,speed:30,kb:4,gold:350,exp:100,boss:1},
   hito:{name:'一つ目怪人',sp:'mon',hp:80,atk:9,range:26,rate:1.0,speed:46,kb:3,s:.62,gold:30,exp:4},
   neko:{name:'ネコ面怪人',sp:'neko',hp:75,atk:45,range:44,rate:1.1,speed:48,kb:2,s:1,gold:60,flip:1,exp:9},
-  boss:{name:'紫炎の大怪人',sp:'boss',hp:2600,atk:120,range:70,rate:2.6,speed:11,kb:4,s:1.5,gold:500,flip:1,area:1,boss:1,exp:120},
+  boss:{name:'紫炎の大怪人',sp:'boss',hp:2600,atk:120,range:70,rate:3.8,speed:11,kb:4,s:1.5,gold:500,flip:1,area:1,boss:1,exp:120},
   wisp:{name:'人だま怪人',sp:'wisp',hp:50,atk:14,range:26,rate:0.7,speed:56,kb:2,s:1,gold:40,exp:6,fly:30,noflip:1},
   tama:{name:'タマ投げ怪人',sp:'tama',hp:70,atk:13,range:170,rate:2.4,speed:22,kb:2,s:1,gold:50,flip:1,shoot:'ball',exp:7}
 };
@@ -669,7 +669,7 @@ function update(dt){
     /* 貫通弾：手前の敵から順に、残り回数だけ当てる（同じ敵には1回だけ）。貫通するごとにダメージ半減 */
     if(s.pc){const L=G.units.filter(o=>o.side!==s.side&&!o.dead&&o.state!=='kb'&&!s.hs.includes(o)&&(o.x-s.x)*s.side<o.w/2+4&&(o.x-px)*s.side>-o.w/2-4).sort((a,b)=>(a.x-b.x)*s.side);
       for(const o of L){hurt(o,s.dmg);s.dmg/=2;s.hs.push(o);if(--s.pc<=0){s.done=1;break}}if(s.done)continue}
-    const hit=!s.pc?G.units.find(o=>o.side!==s.side&&!o.dead&&(o.state!=='kb'||(s.k==='pel'&&o.kbT===0&&o.hp>0))&&(o.x-s.x)*s.side<o.w/2+4&&(o.x-px)*s.side>-o.w/2-4):null; /* 1コマで進んだ範囲すべてで判定 */
+    const hit=!s.pc?G.units.filter(o=>o.side!==s.side&&!o.dead&&(o.state!=='kb'||(s.k==='pel'&&o.kbT===0&&o.hp>0))&&(o.x-s.x)*s.side<o.w/2+4&&(o.x-px)*s.side>-o.w/2-4).sort((a,b)=>(a.x-b.x)*s.side)[0]:null; /* 重なっていても一番手前に当てる。1コマで進んだ範囲すべてで判定 */
     if(hit){if(s.sp){for(const o of G.units)if(o.side!==s.side&&!o.dead&&o.state!=='kb'&&Math.abs(o.x-hit.x)<s.sp+o.w*.3)hurt(o,s.dmg);G.fx.push({ak:'boom',x:hit.x,side:s.side,fy:0,t:0,life:.5,k:.7});G.shake=Math.max(G.shake||0,.25)}else hurt(hit,s.dmg);s.done=1;if(s.k==='pel'){const f=G.fx[G.fx.length-1];f.x+=(s.i%3-1)*26;f.y=GY-hit.w*1.4-10-(s.i>2?22:0)-(s.i%3)*5}}else if(s.side===1?s.x>=ECX-80:s.x<=PCX+80){hitCastle(s.side,s.dmg);s.done=1}else if(s.t>(s.life||2))s.done=1}
   G.shots=G.shots.filter(s=>!s.done);
   for(const f of G.fx)f.t+=dt;G.fx=G.fx.filter(f=>f.t<(f.life||.8));
